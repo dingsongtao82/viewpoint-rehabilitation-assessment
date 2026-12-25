@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+data/downloads/joint_sequences_archive/
+data/extracted/
+results/cache/
+results/*.joblib

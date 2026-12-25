@@ -1,0 +1,111 @@
+{
+  "analysis": "frozen_unseen_sector_stress_test",
+  "participants": 5,
+  "tasks": 15,
+  "methods": [
+    "Fixed-2D",
+    "Reliability-gated-TCN",
+    "Estimated-view-3D",
+    "Paired-view-TCN",
+    "Residual-view-TCN"
+  ],
+  "expert_models": 165,
+  "comparisons": [
+    {
+      "reference": "Fixed-2D",
+      "candidate": "Reliability-gated-TCN",
+      "reference_macro_ap_mean": 0.39464788280668117,
+      "candidate_macro_ap_mean": 0.3712172808129863,
+      "macro_ap_gain_mean": -0.023430601993694854,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.06764579015783352,
+        0.033849254752565706
+      ],
+      "positive_participants": 1,
+      "exact_two_sided_sign_p": 0.375
+    },
+    {
+      "reference": "Estimated-view-3D",
+      "candidate": "Reliability-gated-TCN",
+      "reference_macro_ap_mean": 0.36512676123068816,
+      "candidate_macro_ap_mean": 0.3712172808129863,
+      "macro_ap_gain_mean": 0.0060905195822982035,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.05133388123513181,
+        0.07398469123476195
+      ],
+      "positive_participants": 2,
+      "exact_two_sided_sign_p": 1.0
+    },
+    {
+      "reference": "Paired-view-TCN",
+      "candidate": "Residual-view-TCN",
+      "reference_macro_ap_mean": 0.36860147501559704,
+      "candidate_macro_ap_mean": 0.36893070430113173,
+      "macro_ap_gain_mean": 0.00032922928553463793,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.017218620373624285,
+        0.015512655342632097
+      ],
+      "positive_participants": 3,
+      "exact_two_sided_sign_p": 1.0
+    },
+    {
+      "reference": "Paired-view-TCN",
+      "candidate": "Reliability-gated-TCN",
+      "reference_macro_ap_mean": 0.36860147501559704,
+      "candidate_macro_ap_mean": 0.3712172808129863,
+      "macro_ap_gain_mean": 0.0026158057973892923,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.001983262541982825,
+        0.00755145292544658
+      ],
+      "positive_participants": 4,
+      "exact_two_sided_sign_p": 0.375
+    }
+  ],
+  "task_comparisons_bh_significant": 0,
+  "gate_diagnostics": {
+    "mean_gate_weight": 0.15976547910152722,
+    "gate_weight_quantiles": {
+      "0.0": 1.018240669061614e-59,
+      "0.1": 8.434969734392409e-14,
+      "0.5": 0.0108149309726254,
+      "0.9": 0.5977816318076451,
+      "1.0": 0.9984558876548772
+    },
+    "mean_support_distance": 20.34920374657237,
+    "support_distance_quantiles": {
+      "0.0": 0.0063362121582031,
+      "0.5": 20.363964080810547,
+      "0.9": 38.08979034423828,
+      "1.0": 49.32899856567383
+    },
+    "mean_gate_by_person": {
+      "P1": 0.20964737155596383,
+      "P2": 0.08810296262523255,
+      "P3": 0.07605206841010329,
+      "P4": 0.19552561029679963,
+      "P5": 0.22874330297620013
+    },
+    "mean_gate_by_task": {
+      "ex1:ERR_ARM_FORWARD": 0.18413023659930566,
+      "ex1:ERR_BENT_ARM": 0.062266042765086696,
+      "ex1:ERR_ELEVATED_SHOULDER": 0.16293690031895175,
+      "ex1:ERR_HEAD_TO_SIDE": 0.09204319124256162,
+      "ex1:ERR_LOW_ABDUCTION": 0.20028605852230053,
+      "ex6:ERR_KNEES_FORWARD": 0.185127388716002,
+      "ex6:ERR_KNEES_INSIDE": 0.08459909424683935,
+      "ex6:ERR_LIFTED_HEELS": 0.1510043458103931,
+      "ex6:ERR_SHALLOW_SQUAT": 0.11757404996201025,
+      "ex6:ERR_TORSO_TO_SIDE": 0.13168650257595993,
+      "ex7:ERR_ARM_TO_SIDE": 0.2382946478560403,
+      "ex7:ERR_BENT_ARM": 0.18452235794775138,
+      "ex7:ERR_ELEVATED_SHOULDER": 0.1870366907840814,
+      "ex7:ERR_TORSO_FORWARD": 0.20561896419901401,
+      "ex7:ERR_TORSO_ROTATION": 0.21039871972195698
+    }
+  },
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261225
+}

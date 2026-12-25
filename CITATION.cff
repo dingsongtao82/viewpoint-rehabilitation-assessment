@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+title: "Estimated viewpoint conditioning for monocular rehabilitation error assessment"
+message: Please cite the associated article and the REHAB26-ViewAngles dataset.
+type: software
+authors:
+  - family-names: Ding
+    given-names: Songtao
+    email: dingst@njit.edu.cn
+    affiliation: Nanjing Institute of Technology
+  - family-names: Yan
+    given-names: Xichen
+    affiliation: Jiangsu Province Hospital
+version: 0.3.1
+date-released: 2026-12-25
+license: MIT
+keywords:
+  - rehabilitation exercise
+  - human pose estimation
+  - camera viewpoint
+  - selective prediction
+references:
+  - type: dataset
+    title: "REHAB26-ViewAngles: A multi-view dataset for studying camera viewpoint in rehabilitation exercises"
+    doi: 10.5281/zenodo.23018128

@@ -1,0 +1,56 @@
+{
+  "methods_evaluated": [
+    "Estimated-view-3D",
+    "Fixed-2D",
+    "Temporal-Estimated-view-3D",
+    "Temporal-Fixed-2D"
+  ],
+  "participants": 5,
+  "tasks": 15,
+  "temporal_prediction_rows": 49950,
+  "training_models": 150,
+  "comparisons": [
+    {
+      "reference": "Temporal-Fixed-2D",
+      "candidate": "Temporal-Estimated-view-3D",
+      "reference_macro_ap_mean": 0.5459909743684505,
+      "candidate_macro_ap_mean": 0.5131322248870244,
+      "macro_ap_gain_mean": -0.03285874948142621,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.0629424859627202,
+        0.0017030942529172618
+      ],
+      "positive_participants": 1,
+      "exact_two_sided_sign_p": 0.375
+    },
+    {
+      "reference": "Fixed-2D",
+      "candidate": "Temporal-Fixed-2D",
+      "reference_macro_ap_mean": 0.4905674931224273,
+      "candidate_macro_ap_mean": 0.5459909743684505,
+      "macro_ap_gain_mean": 0.05542348124602311,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.023937609738014846,
+        0.12637518555347757
+      ],
+      "positive_participants": 4,
+      "exact_two_sided_sign_p": 0.375
+    },
+    {
+      "reference": "Estimated-view-3D",
+      "candidate": "Temporal-Estimated-view-3D",
+      "reference_macro_ap_mean": 0.5567276744297828,
+      "candidate_macro_ap_mean": 0.5131322248870244,
+      "macro_ap_gain_mean": -0.04359544954275847,
+      "macro_ap_gain_ci95_hierarchical_bootstrap": [
+        -0.12856345198129013,
+        0.02651338377324235
+      ],
+      "positive_participants": 2,
+      "exact_two_sided_sign_p": 1.0
+    }
+  ],
+  "temporal_task_comparisons_bh_significant": 0,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261225
+}

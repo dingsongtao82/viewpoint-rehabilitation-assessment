@@ -1,0 +1,4 @@
+reference,candidate,reference_macro_ap_mean,candidate_macro_ap_mean,macro_ap_gain_mean,macro_ap_gain_ci95_hierarchical_bootstrap,positive_participants,exact_two_sided_sign_p
+Temporal-Fixed-2D,Temporal-Estimated-view-3D,0.5459909743684505,0.5131322248870244,-0.03285874948142621,"[-0.0629424859627202, 0.0017030942529172618]",1,0.375
+Fixed-2D,Temporal-Fixed-2D,0.4905674931224273,0.5459909743684505,0.05542348124602311,"[-0.023937609738014846, 0.12637518555347757]",4,0.375
+Estimated-view-3D,Temporal-Estimated-view-3D,0.5567276744297828,0.5131322248870244,-0.04359544954275847,"[-0.12856345198129013, 0.02651338377324235]",2,1.0

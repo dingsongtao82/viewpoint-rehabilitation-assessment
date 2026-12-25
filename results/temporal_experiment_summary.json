@@ -1,0 +1,18 @@
+{
+  "prediction_rows": 49950,
+  "observations": 4995,
+  "tasks": 15,
+  "methods": [
+    "Temporal-Estimated-view-3D",
+    "Temporal-Fixed-2D"
+  ],
+  "participants": 5,
+  "inner_oof_models": 120,
+  "outer_final_models": 30,
+  "total_models": 150,
+  "elapsed_seconds": 1747.3108838000003,
+  "epochs_per_model": 50,
+  "sequence_length": 64,
+  "signals": 20,
+  "smoke_test": false
+}

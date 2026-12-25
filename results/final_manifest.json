@@ -1,0 +1,520 @@
+{
+  "paper_markdown_files": 4,
+  "paper_files": [
+    "paper/manuscript.md",
+    "paper/supplementary_material.md",
+    "paper/references.md",
+    "paper/cover_letter_bspc.md"
+  ],
+  "pdf_figures": 5,
+  "figure_files": [
+    "results/figures/fig1_orientation.pdf",
+    "results/figures/fig2_view_error_heatmap.pdf",
+    "results/figures/fig3_risk_coverage.pdf",
+    "results/figures/fig4_calibration.pdf",
+    "results/figures/fig5_participant_results.pdf"
+  ],
+  "valid_csv_tables": 63,
+  "valid_csv_table_files": [
+    "results/tables/central_window_metrics_person.csv",
+    "results/tables/central_window_metrics_person_task.csv",
+    "results/tables/central_window_predictions.csv",
+    "results/tables/figure1_orientation.csv",
+    "results/tables/figure2_view_error_heatmap.csv",
+    "results/tables/figure3_risk_coverage.csv",
+    "results/tables/figure4_calibration.csv",
+    "results/tables/figure5_participant_results.csv",
+    "results/tables/metrics_camera.csv",
+    "results/tables/metrics_camera_detail.csv",
+    "results/tables/metrics_exercise.csv",
+    "results/tables/metrics_exercise_camera.csv",
+    "results/tables/metrics_exercise_camera_detail.csv",
+    "results/tables/metrics_exercise_detail.csv",
+    "results/tables/metrics_person.csv",
+    "results/tables/metrics_person_task.csv",
+    "results/tables/metrics_view_angle.csv",
+    "results/tables/metrics_view_angle_detail.csv",
+    "results/tables/orientation_metrics_person.csv",
+    "results/tables/orientation_predictions.csv",
+    "results/tables/outer_predictions.csv",
+    "results/tables/reliability_comparison_summary.csv",
+    "results/tables/reliability_metrics_person.csv",
+    "results/tables/reliability_metrics_person_task.csv",
+    "results/tables/reliability_predictions.csv",
+    "results/tables/reliability_sector_comparison_summary.csv",
+    "results/tables/reliability_sector_metrics_person.csv",
+    "results/tables/reliability_sector_metrics_person_task.csv",
+    "results/tables/reliability_sector_predictions.csv",
+    "results/tables/reliability_sector_task_gain_summary.csv",
+    "results/tables/reliability_sector_training_audit.csv",
+    "results/tables/reliability_task_gain_summary.csv",
+    "results/tables/reliability_training_audit.csv",
+    "results/tables/risk_coverage.csv",
+    "results/tables/robustness_gain_summary.csv",
+    "results/tables/robustness_metrics_person.csv",
+    "results/tables/robustness_metrics_person_task.csv",
+    "results/tables/robustness_predictions.csv",
+    "results/tables/sector_metrics.csv",
+    "results/tables/sector_metrics_person.csv",
+    "results/tables/sector_predictions.csv",
+    "results/tables/selective_aurc_person.csv",
+    "results/tables/selective_gate_summary.csv",
+    "results/tables/selective_participant.csv",
+    "results/tables/sensitivity_intended_only.csv",
+    "results/tables/sensitivity_intended_only_predictions.csv",
+    "results/tables/table1_dataset.csv",
+    "results/tables/table2_main_metrics.csv",
+    "results/tables/table3_task_heterogeneity.csv",
+    "results/tables/table4_secondary_analyses.csv",
+    "results/tables/table5_temporal_metrics.csv",
+    "results/tables/table6_reliability_metrics.csv",
+    "results/tables/task_gain_summary.csv",
+    "results/tables/temporal_comparison_summary.csv",
+    "results/tables/temporal_metrics_person.csv",
+    "results/tables/temporal_metrics_person_task.csv",
+    "results/tables/temporal_predictions.csv",
+    "results/tables/temporal_task_gain_summary.csv",
+    "results/tables/temporal_training_audit.csv",
+    "results/tables/torso_rotation_coupling_differences.csv",
+    "results/tables/torso_rotation_coupling_person.csv",
+    "results/tables/torso_rotation_coupling_physical.csv",
+    "results/tables/tuning.csv"
+  ],
+  "discovered_tests": 45,
+  "primary_gain": 0.06616018130735539,
+  "primary_ci95": [
+    0.04159590436361339,
+    0.08483187589316342
+  ],
+  "positive_participants": 5,
+  "exact_sign_p": 0.0625,
+  "intended_only_gain": 0.07119050632420536,
+  "intended_only_ci95": [
+    0.047755403158137935,
+    0.09516835692484633
+  ],
+  "task_bh_significant": 0,
+  "orientation_summary": {
+    "participant_mean_median_ae": 5.342416986309312,
+    "participant_mean_within_15": 0.9300126766037742,
+    "pooled_median_ae_descriptive": 5.281103047073714,
+    "pooled_within_15_descriptive": 0.9295295295295295
+  },
+  "selective": {
+    "best_gate": "confidence",
+    "relative_risk_reduction_80_mean": 0.13514302168811204,
+    "improved_participants": 5,
+    "actual_coverage_80_mean": 0.7975052077131723,
+    "actual_coverage_80_range": [
+      0.7843665093665094,
+      0.8139011799410029
+    ],
+    "normalized_partial_aurc_mean": 0.23557430372270965,
+    "normalized_partial_aurc_range": [
+      0.17844414697248767,
+      0.28830560007002826
+    ],
+    "aurc_definition": "Trapezoidal mean risk over the observed coverage span induced by frozen training-OOF thresholds at target coverages 0.60-1.00",
+    "max_rejection_share": 0.21435633774965396,
+    "concentration_ok": true,
+    "criterion_3_selective": false
+  },
+  "robustness_conditions": [
+    {
+      "condition": "correct_vs_error",
+      "macro_ap_gain_mean": 0.0516113825325998,
+      "ci95_low": 0.0220523388471603,
+      "ci95_high": 0.0765385350269859,
+      "positive_participants": 5,
+      "exact_two_sided_sign_p": 0.0625
+    },
+    {
+      "condition": "exclude_extreme_view",
+      "macro_ap_gain_mean": 0.048581339338808,
+      "ci95_low": 0.027353418199186,
+      "ci95_high": 0.0667540031345638,
+      "positive_participants": 5,
+      "exact_two_sided_sign_p": 0.0625
+    },
+    {
+      "condition": "visibility_filtered",
+      "macro_ap_gain_mean": 0.0521361149837126,
+      "ci95_low": 0.0270035340133504,
+      "ci95_high": 0.0737713886005392,
+      "positive_participants": 5,
+      "exact_two_sided_sign_p": 0.0625
+    },
+    {
+      "condition": "exclude_torso_rotation_task",
+      "macro_ap_gain_mean": 0.0683923238523262,
+      "ci95_low": 0.0410068599618253,
+      "ci95_high": 0.0887846217202763,
+      "positive_participants": 5,
+      "exact_two_sided_sign_p": 0.0625
+    },
+    {
+      "condition": "central_50_percent_window",
+      "macro_ap_gain_mean": 0.0910520133276655,
+      "ci95_low": 0.0624325965215353,
+      "ci95_high": 0.1112385343635409,
+      "positive_participants": 5,
+      "exact_two_sided_sign_p": 0.0625
+    }
+  ],
+  "temporal_extension": {
+    "statistical_summary": {
+      "methods_evaluated": [
+        "Estimated-view-3D",
+        "Fixed-2D",
+        "Temporal-Estimated-view-3D",
+        "Temporal-Fixed-2D"
+      ],
+      "participants": 5,
+      "tasks": 15,
+      "temporal_prediction_rows": 49950,
+      "training_models": 150,
+      "comparisons": [
+        {
+          "reference": "Temporal-Fixed-2D",
+          "candidate": "Temporal-Estimated-view-3D",
+          "reference_macro_ap_mean": 0.5459909743684505,
+          "candidate_macro_ap_mean": 0.5131322248870244,
+          "macro_ap_gain_mean": -0.03285874948142621,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.0629424859627202,
+            0.0017030942529172618
+          ],
+          "positive_participants": 1,
+          "exact_two_sided_sign_p": 0.375
+        },
+        {
+          "reference": "Fixed-2D",
+          "candidate": "Temporal-Fixed-2D",
+          "reference_macro_ap_mean": 0.4905674931224273,
+          "candidate_macro_ap_mean": 0.5459909743684505,
+          "macro_ap_gain_mean": 0.05542348124602311,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.023937609738014846,
+            0.12637518555347757
+          ],
+          "positive_participants": 4,
+          "exact_two_sided_sign_p": 0.375
+        },
+        {
+          "reference": "Estimated-view-3D",
+          "candidate": "Temporal-Estimated-view-3D",
+          "reference_macro_ap_mean": 0.5567276744297828,
+          "candidate_macro_ap_mean": 0.5131322248870244,
+          "macro_ap_gain_mean": -0.04359544954275847,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.12856345198129013,
+            0.02651338377324235
+          ],
+          "positive_participants": 2,
+          "exact_two_sided_sign_p": 1.0
+        }
+      ],
+      "temporal_task_comparisons_bh_significant": 0,
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261225
+    },
+    "experiment_summary": {
+      "prediction_rows": 49950,
+      "observations": 4995,
+      "tasks": 15,
+      "methods": [
+        "Temporal-Estimated-view-3D",
+        "Temporal-Fixed-2D"
+      ],
+      "participants": 5,
+      "inner_oof_models": 120,
+      "outer_final_models": 30,
+      "total_models": 150,
+      "elapsed_seconds": 1747.3108838000003,
+      "epochs_per_model": 50,
+      "sequence_length": 64,
+      "signals": 20,
+      "smoke_test": false
+    }
+  },
+  "reliability_extension": {
+    "statistical_summary": {
+      "analysis": "post_plan_frozen_reliability_extension",
+      "participants": 5,
+      "tasks": 15,
+      "methods": [
+        "Temporal-Fixed-2D",
+        "Reliability-gated-TCN",
+        "Paired-view-TCN",
+        "Residual-view-TCN"
+      ],
+      "expert_models": 165,
+      "comparisons": [
+        {
+          "reference": "Temporal-Fixed-2D",
+          "candidate": "Reliability-gated-TCN",
+          "reference_macro_ap_mean": 0.5459909743684505,
+          "candidate_macro_ap_mean": 0.5367993735149886,
+          "macro_ap_gain_mean": -0.009191600853461778,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.032524403246474515,
+            0.01556666899502369
+          ],
+          "positive_participants": 2,
+          "exact_two_sided_sign_p": 1.0
+        },
+        {
+          "reference": "Temporal-Fixed-2D",
+          "candidate": "Paired-view-TCN",
+          "reference_macro_ap_mean": 0.5459909743684505,
+          "candidate_macro_ap_mean": 0.5361709435571808,
+          "macro_ap_gain_mean": -0.009820030811269632,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.03262253711758818,
+            0.014983487338735228
+          ],
+          "positive_participants": 2,
+          "exact_two_sided_sign_p": 1.0
+        },
+        {
+          "reference": "Paired-view-TCN",
+          "candidate": "Residual-view-TCN",
+          "reference_macro_ap_mean": 0.5361709435571808,
+          "candidate_macro_ap_mean": 0.5328849359448846,
+          "macro_ap_gain_mean": -0.0032860076122962047,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.013322690208811263,
+            0.00558712680655975
+          ],
+          "positive_participants": 1,
+          "exact_two_sided_sign_p": 0.375
+        },
+        {
+          "reference": "Paired-view-TCN",
+          "candidate": "Reliability-gated-TCN",
+          "reference_macro_ap_mean": 0.5361709435571808,
+          "candidate_macro_ap_mean": 0.5367993735149886,
+          "macro_ap_gain_mean": 0.0006284299578078522,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.00292338353976091,
+            0.004564457866422063
+          ],
+          "positive_participants": 3,
+          "exact_two_sided_sign_p": 1.0
+        }
+      ],
+      "task_comparisons_bh_significant": 0,
+      "gate_diagnostics": {
+        "mean_gate_weight": 0.5024272974852333,
+        "gate_weight_quantiles": {
+          "0.0": 0.0013791933094735,
+          "0.1": 0.32397519527487145,
+          "0.5": 0.4899009219203141,
+          "0.9": 0.7087566183667863,
+          "1.0": 0.9994539379868403
+        },
+        "mean_support_distance": 0.08663920174251205,
+        "support_distance_quantiles": {
+          "0.0": 2.6702880859375e-05,
+          "0.5": 0.0375041961669921,
+          "0.9": 0.1883926391601562,
+          "1.0": 4.057518005371094
+        },
+        "mean_gate_by_person": {
+          "P1": 0.5210973100753261,
+          "P2": 0.49643904232998803,
+          "P3": 0.52223088512501,
+          "P4": 0.4913434964239803,
+          "P5": 0.4815070553288248
+        },
+        "mean_gate_by_task": {
+          "ex1:ERR_ARM_FORWARD": 0.4988231106356717,
+          "ex1:ERR_BENT_ARM": 0.5137113532026312,
+          "ex1:ERR_ELEVATED_SHOULDER": 0.5018705788926604,
+          "ex1:ERR_HEAD_TO_SIDE": 0.4936112470339044,
+          "ex1:ERR_LOW_ABDUCTION": 0.503269809174501,
+          "ex6:ERR_KNEES_FORWARD": 0.5070572029328679,
+          "ex6:ERR_KNEES_INSIDE": 0.5397890541479016,
+          "ex6:ERR_LIFTED_HEELS": 0.48537342152970764,
+          "ex6:ERR_SHALLOW_SQUAT": 0.5063751432159189,
+          "ex6:ERR_TORSO_TO_SIDE": 0.48772011335482307,
+          "ex7:ERR_ARM_TO_SIDE": 0.48494490970171067,
+          "ex7:ERR_BENT_ARM": 0.4994165176691766,
+          "ex7:ERR_ELEVATED_SHOULDER": 0.4974125187047892,
+          "ex7:ERR_TORSO_FORWARD": 0.5018705972869976,
+          "ex7:ERR_TORSO_ROTATION": 0.5151909637794579
+        }
+      },
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261225
+    },
+    "experiment_summary": {
+      "prediction_rows": 74925,
+      "observations": 4995,
+      "tasks": 15,
+      "methods": [
+        "Paired-view-TCN",
+        "Reliability-gated-TCN",
+        "Residual-view-TCN"
+      ],
+      "participants": 5,
+      "inner_oof_models": 60,
+      "pair_held_oof_models": 90,
+      "outer_final_models": 15,
+      "total_models": 165,
+      "elapsed_seconds": 1926.453832900001,
+      "epochs_per_model": 50,
+      "mean_gate_weight": 0.5024272974852333,
+      "mean_support_distance": 0.08663920174251209,
+      "smoke_test": false,
+      "unseen_sector_test": false
+    },
+    "sector_statistical_summary": {
+      "analysis": "frozen_unseen_sector_stress_test",
+      "participants": 5,
+      "tasks": 15,
+      "methods": [
+        "Fixed-2D",
+        "Reliability-gated-TCN",
+        "Estimated-view-3D",
+        "Paired-view-TCN",
+        "Residual-view-TCN"
+      ],
+      "expert_models": 165,
+      "comparisons": [
+        {
+          "reference": "Fixed-2D",
+          "candidate": "Reliability-gated-TCN",
+          "reference_macro_ap_mean": 0.39464788280668117,
+          "candidate_macro_ap_mean": 0.3712172808129863,
+          "macro_ap_gain_mean": -0.023430601993694854,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.06764579015783352,
+            0.033849254752565706
+          ],
+          "positive_participants": 1,
+          "exact_two_sided_sign_p": 0.375
+        },
+        {
+          "reference": "Estimated-view-3D",
+          "candidate": "Reliability-gated-TCN",
+          "reference_macro_ap_mean": 0.36512676123068816,
+          "candidate_macro_ap_mean": 0.3712172808129863,
+          "macro_ap_gain_mean": 0.0060905195822982035,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.05133388123513181,
+            0.07398469123476195
+          ],
+          "positive_participants": 2,
+          "exact_two_sided_sign_p": 1.0
+        },
+        {
+          "reference": "Paired-view-TCN",
+          "candidate": "Residual-view-TCN",
+          "reference_macro_ap_mean": 0.36860147501559704,
+          "candidate_macro_ap_mean": 0.36893070430113173,
+          "macro_ap_gain_mean": 0.00032922928553463793,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.017218620373624285,
+            0.015512655342632097
+          ],
+          "positive_participants": 3,
+          "exact_two_sided_sign_p": 1.0
+        },
+        {
+          "reference": "Paired-view-TCN",
+          "candidate": "Reliability-gated-TCN",
+          "reference_macro_ap_mean": 0.36860147501559704,
+          "candidate_macro_ap_mean": 0.3712172808129863,
+          "macro_ap_gain_mean": 0.0026158057973892923,
+          "macro_ap_gain_ci95_hierarchical_bootstrap": [
+            -0.001983262541982825,
+            0.00755145292544658
+          ],
+          "positive_participants": 4,
+          "exact_two_sided_sign_p": 0.375
+        }
+      ],
+      "task_comparisons_bh_significant": 0,
+      "gate_diagnostics": {
+        "mean_gate_weight": 0.15976547910152722,
+        "gate_weight_quantiles": {
+          "0.0": 1.018240669061614e-59,
+          "0.1": 8.434969734392409e-14,
+          "0.5": 0.0108149309726254,
+          "0.9": 0.5977816318076451,
+          "1.0": 0.9984558876548772
+        },
+        "mean_support_distance": 20.34920374657237,
+        "support_distance_quantiles": {
+          "0.0": 0.0063362121582031,
+          "0.5": 20.363964080810547,
+          "0.9": 38.08979034423828,
+          "1.0": 49.32899856567383
+        },
+        "mean_gate_by_person": {
+          "P1": 0.20964737155596383,
+          "P2": 0.08810296262523255,
+          "P3": 0.07605206841010329,
+          "P4": 0.19552561029679963,
+          "P5": 0.22874330297620013
+        },
+        "mean_gate_by_task": {
+          "ex1:ERR_ARM_FORWARD": 0.18413023659930566,
+          "ex1:ERR_BENT_ARM": 0.062266042765086696,
+          "ex1:ERR_ELEVATED_SHOULDER": 0.16293690031895175,
+          "ex1:ERR_HEAD_TO_SIDE": 0.09204319124256162,
+          "ex1:ERR_LOW_ABDUCTION": 0.20028605852230053,
+          "ex6:ERR_KNEES_FORWARD": 0.185127388716002,
+          "ex6:ERR_KNEES_INSIDE": 0.08459909424683935,
+          "ex6:ERR_LIFTED_HEELS": 0.1510043458103931,
+          "ex6:ERR_SHALLOW_SQUAT": 0.11757404996201025,
+          "ex6:ERR_TORSO_TO_SIDE": 0.13168650257595993,
+          "ex7:ERR_ARM_TO_SIDE": 0.2382946478560403,
+          "ex7:ERR_BENT_ARM": 0.18452235794775138,
+          "ex7:ERR_ELEVATED_SHOULDER": 0.1870366907840814,
+          "ex7:ERR_TORSO_FORWARD": 0.20561896419901401,
+          "ex7:ERR_TORSO_ROTATION": 0.21039871972195698
+        }
+      },
+      "bootstrap_replicates": 2000,
+      "bootstrap_seed": 20261225
+    },
+    "sector_experiment_summary": {
+      "prediction_rows": 18195,
+      "observations": 1213,
+      "tasks": 15,
+      "methods": [
+        "Paired-view-TCN",
+        "Reliability-gated-TCN",
+        "Residual-view-TCN"
+      ],
+      "participants": 5,
+      "inner_oof_models": 60,
+      "pair_held_oof_models": 90,
+      "outer_final_models": 15,
+      "total_models": 165,
+      "elapsed_seconds": 1601.5316323000006,
+      "epochs_per_model": 50,
+      "mean_gate_weight": 0.15976547910152722,
+      "mean_support_distance": 20.34920374657237,
+      "smoke_test": false,
+      "unseen_sector_test": true
+    }
+  },
+  "criteria": {
+    "angle": true,
+    "detection": true,
+    "selective": false,
+    "full_self_diagnosis_claim": false
+  },
+  "submission_blockers": [
+    "Verify and retain the institutional determination's official committee name, exact wording, date, and reference number if issued; obtain written clarification from the dataset custodians regarding original ethics review, consent, and RGB public release",
+    "Obtain both authors' approval of the final author order, affiliations, corresponding-author details, and CRediT statement; confirm that the generative-AI statement lists every AI tool actually used and matches journal policy",
+    "Recheck current Chinese Academy of Sciences warning-list status on submission date",
+    "Update Scopus/Web of Science literature search before submission",
+    "Recheck preprint publication status immediately before submission",
+    "Verify arXiv:2606.17615 metadata and decide whether to cite SkillMoV as the mixture-of-view routing boundary",
+    "Archive code and generated results with a persistent DOI"
+  ]
+}

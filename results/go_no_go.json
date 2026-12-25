@@ -1,0 +1,13 @@
+{
+  "angle_participant_mean_median_ae": 5.342416986309312,
+  "angle_participant_mean_within_15": 0.9300126766037742,
+  "angle_pooled_median_ae_descriptive": 5.281103047073714,
+  "angle_pooled_within_15_descriptive": 0.9295295295295295,
+  "macro_ap_gain_mean": 0.06616018130735538,
+  "macro_ap_gain_positive_participants": 5,
+  "criterion_1_angle": true,
+  "criterion_2_detection": true,
+  "criterion_3_selective": false,
+  "selective_best_gate": "confidence",
+  "selective_risk_reduction_80": 0.13514302168811204
+}

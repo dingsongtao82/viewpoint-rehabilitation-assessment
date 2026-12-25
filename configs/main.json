@@ -1,0 +1,20 @@
+{
+  "seed": 20261225,
+  "angle_model_alphas": [0.1, 1.0, 10.0, 100.0],
+  "classifier_C": [0.01, 0.1, 1.0, 10.0],
+  "coverages": [1.0, 0.9, 0.8, 0.7, 0.6],
+  "bootstrap_replicates": 2000,
+  "visibility_threshold": 0.3,
+  "temporal_sequence_length": 64,
+  "temporal_channels": 24,
+  "temporal_kernel_size": 5,
+  "temporal_dilations": [1, 2, 4],
+  "temporal_dropout": 0.2,
+  "temporal_batch_size": 64,
+  "temporal_learning_rate": 0.001,
+  "temporal_weight_decay": 0.0001,
+  "temporal_epochs": 50,
+  "gated_consistency_weight": 0.1,
+  "gated_residual_l1_weight": 0.01,
+  "gated_support_scale_degrees": 15.0
+}

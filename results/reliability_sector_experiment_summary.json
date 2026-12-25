@@ -1,0 +1,21 @@
+{
+  "prediction_rows": 18195,
+  "observations": 1213,
+  "tasks": 15,
+  "methods": [
+    "Paired-view-TCN",
+    "Reliability-gated-TCN",
+    "Residual-view-TCN"
+  ],
+  "participants": 5,
+  "inner_oof_models": 60,
+  "pair_held_oof_models": 90,
+  "outer_final_models": 15,
+  "total_models": 165,
+  "elapsed_seconds": 1601.5316323000006,
+  "epochs_per_model": 50,
+  "mean_gate_weight": 0.15976547910152722,
+  "mean_support_distance": 20.34920374657237,
+  "smoke_test": false,
+  "unseen_sector_test": true
+}

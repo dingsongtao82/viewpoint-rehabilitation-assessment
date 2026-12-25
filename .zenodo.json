@@ -1,0 +1,31 @@
+{
+  "title": "Estimated viewpoint conditioning for monocular rehabilitation error assessment",
+  "upload_type": "software",
+  "description": "Reproducible code and generated results for a participant-disjoint secondary analysis of REHAB26-ViewAngles. Source RGB, skeleton, and annotation data are not redistributed.",
+  "creators": [
+    {
+      "name": "Ding, Songtao",
+      "affiliation": "Nanjing Institute of Technology"
+    },
+    {
+      "name": "Yan, Xichen",
+      "affiliation": "Jiangsu Province Hospital"
+    }
+  ],
+  "version": "0.3.1",
+  "license": "mit-license",
+  "keywords": [
+    "rehabilitation exercise",
+    "human pose estimation",
+    "camera viewpoint",
+    "selective prediction",
+    "calibration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23018128",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    }
+  ]
+}

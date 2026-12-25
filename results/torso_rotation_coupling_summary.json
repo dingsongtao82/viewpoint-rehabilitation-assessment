@@ -1,0 +1,10 @@
+{
+  "scope": "Exercise 7 physical repetitions; three synchronized views summarized per repetition",
+  "rotation_repetitions": 55,
+  "other_repetitions": 500,
+  "prevalence": 0.0990990990990991,
+  "absolute_view_error_ap": 0.9007093096286025,
+  "angle_spread_ap": 0.9927831199732563,
+  "participant_mean_median_absolute_error_difference": 9.629040740910938,
+  "participant_mean_median_spread_difference": 8.612324668578724
+}

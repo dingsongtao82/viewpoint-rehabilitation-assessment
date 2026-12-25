@@ -1,0 +1,17 @@
+{
+  "macro_ap_gain_mean": 0.06616018130735539,
+  "macro_ap_gain_ci95_hierarchical_bootstrap": [
+    0.04159590436361339,
+    0.08483187589316342
+  ],
+  "positive_participants": 5,
+  "exact_two_sided_sign_p": 0.0625,
+  "intended_only_retrained_gain_mean": 0.07119050632420536,
+  "intended_only_retrained_gain_ci95": [
+    0.047755403158137935,
+    0.09516835692484633
+  ],
+  "task_comparisons_bh_significant": 0,
+  "bootstrap_replicates": 2000,
+  "bootstrap_seed": 20261225
+}

@@ -1,0 +1,3 @@
+--index-url https://mirrors.aliyun.com/pypi/simple/
+--find-links https://mirrors.aliyun.com/pytorch-wheels/cpu/
+torch==2.8.0+cpu

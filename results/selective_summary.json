@@ -1,0 +1,19 @@
+{
+  "best_gate": "confidence",
+  "relative_risk_reduction_80_mean": 0.13514302168811204,
+  "improved_participants": 5,
+  "actual_coverage_80_mean": 0.7975052077131723,
+  "actual_coverage_80_range": [
+    0.7843665093665094,
+    0.8139011799410029
+  ],
+  "normalized_partial_aurc_mean": 0.23557430372270965,
+  "normalized_partial_aurc_range": [
+    0.17844414697248767,
+    0.28830560007002826
+  ],
+  "aurc_definition": "Trapezoidal mean risk over the observed coverage span induced by frozen training-OOF thresholds at target coverages 0.60-1.00",
+  "max_rejection_share": 0.21435633774965396,
+  "concentration_ok": true,
+  "criterion_3_selective": false
+}
