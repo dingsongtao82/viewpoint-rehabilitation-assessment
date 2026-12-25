@@ -683,9 +683,14 @@ REHAB26-ViewAngles is available from Zenodo under CC BY-NC 4.0 at
 https://doi.org/10.5281/zenodo.23018128. The analysis uses the record modified on
 2026-10-01. The annotation SHA-256 is
 `2b431fca60d0f722f47cb5de5844e5ff26203d6881a1cae4991cf79deb40e1e3`.
-Analysis code, configurations, machine-readable result tables and figure source data
-will be archived in a public repository upon submission. Source RGB and skeleton
-data are not redistributed by this project.
+Analysis code, configurations, machine-readable result tables, figure source data,
+and the analysis plan for release v0.3.1 are publicly available at
+https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment (release:
+https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment/releases/tag/v0.3.1).
+The release is archived on Zenodo at https://zenodo.org/records/25632169 under
+version DOI https://doi.org/10.5281/zenodo.25632169 (concept DOI:
+https://doi.org/10.5281/zenodo.25632168; released 2026-12-25). Source RGB and
+skeleton data are not redistributed by this project.
 
 ### Ethics approval and consent to participate
 

@@ -48,10 +48,18 @@ python -m unittest discover -s tests -v
 
 The source-data hashes and analysis configuration are versioned in the project, and
 generated tables retain fold, method, task, and participant identifiers needed to
-trace reported summaries. The current local code-release metadata is version `0.3.1`;
-the public repository URL and persistent DOI remain submission blockers. Outer
+trace reported summaries. The current code release is version `0.3.1`. Outer
 evaluation is leave-one-participant-out. No camera view or repetition from the held-out
 participant is used for fitting, feature selection, calibration, or abstention rules.
+
+### Code availability and citation
+
+- GitHub repository: https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment
+- GitHub release (v0.3.1): https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment/releases/tag/v0.3.1
+- Zenodo record: https://zenodo.org/records/25632169
+- Version DOI (cite this version): https://doi.org/10.5281/zenodo.25632169
+- Concept DOI (all versions): https://doi.org/10.5281/zenodo.25632168
+- Publication date: 2026-12-25
 
 ### Temporal baseline extension
 

@@ -9,7 +9,7 @@
 - Recheck the target journal in the author's institutionally recognized current Chinese Academy of Sciences warning system on the submission date.
 - Run an updated Scopus/Web of Science search immediately before submission for work combining viewpoint estimation, error-specific rehabilitation assessment, calibration, and abstention.
 - Recheck publication status for references 2, 3, 5, and 10 immediately before submission; their author metadata was verified through the arXiv API on 2026-12-25.
-- Archive code and generated tables in a public repository with a DOI. Do not redistribute the CC BY-NC dataset.
+- [x] Code and generated tables are archived in a public repository with a version DOI: https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment (release v0.3.1: https://github.com/dingsongtao82/viewpoint-rehabilitation-assessment/releases/tag/v0.3.1), Zenodo record https://zenodo.org/records/25632169, version DOI https://doi.org/10.5281/zenodo.25632169, concept DOI https://doi.org/10.5281/zenodo.25632168, released 2026-12-25. The CC BY-NC dataset is not redistributed.
 
 ## Scientific checks
 
